@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Ayman
 
-**Android & Desktop Developer** — `Flutter` · `Kotlin (Jetpack Compose)` · `Python`
+**Android & Desktop Developer** — `Flutter` · `Kotlin (Jetpack Compose)` · `Tauri v2 / Rust` · `React / TS` · `Python`
 
 I build **privacy-first, offline-first** mobile and desktop applications engineered for modern **Android 16 (API 36)** standards, 16 KB page-size compliance, clean architecture, and real-world reliability.
 
@@ -8,15 +8,16 @@ I build **privacy-first, offline-first** mobile and desktop applications enginee
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-|[**Itqan (إتقان)**](https://github.com/ahmed-ayman-dev/itqan) | Flutter · Native Kotlin · SQLite | Offline-first (`0 INTERNET`) spaced-repetition & study notes app. Features a custom native Android `PdfRenderer` engine (`0 KB` third-party `.so` bloat, Android 15+ password PDF support), 2-mode PDF-to-Questions splitter, offline AI report generator, and cross-device `.ZIP` backup/restore. |
-| **Thabat (ثبات)** | Kotlin · Jetpack Compose | Ultra-lightweight (`2.55 MB`) offline focus & study guard (`0 INTERNET`), Android 16 16 KB aligned, V1/V2/V3 signed release, verified with automated tests. |
+| [**Itqan (إتقان)**](https://github.com/ahmed-ayman-dev/itqan) | Flutter · Native Kotlin · SQLite | Offline-first (`0 INTERNET`) spaced-repetition & study notes app. Features a custom native Android `PdfRenderer` engine (`0 KB` third-party `.so` bloat, Android 15+ password PDF support), 2-mode PDF-to-Questions splitter, offline AI report generator, and cross-device `.ZIP` backup/restore (`106/106` tests). |
+| **Thabat (ثبات)** | Kotlin · Jetpack Compose | Ultra-lightweight (`2.55 MB`) offline focus & study guard (`0 INTERNET`), **547ms cold start on Android 16**, 16 KB aligned, V2/V3 signed release, verified with `46/46` automated tests. |
 | **ClipSnap (مقتطف)** | Android · Java 17 · FFmpeg · aria2c | High-speed multi-engine media downloader and audio extractor with Cronet HTTP/3 support. |
-| **Laqta Studio (لقطة)** | Windows Desktop · FFmpeg | Desktop screen recorder & video editor with audio isolation, interactive overlays, and privacy blur *(In Active Development)*. |
+| **Laqta Studio (لقطة)** | Tauri v2 · Rust · React / TS · FFmpeg | Windows desktop screen recorder & AI video editor with system audio isolation, interactive overlays, and privacy blur *(In Active Development)*. |
 
 ### Core Technical Stack
 
 - **Mobile:** Flutter (Dart), Native Android (Kotlin, Jetpack Compose, `MethodChannel`), SQLite, Android 14–16 (API 34–36), 16 KB ELF Alignment, R8 / `--obfuscate`
-- **Desktop & Systems:** Python (`asyncio`, WebSockets), FFmpeg, Automated Android Emulator Visual QA (`adb`, `logcat`)
+- **Desktop & Systems:** Tauri v2, Rust, React / TypeScript, Python (`asyncio`, WebSockets), FFmpeg, Automated Android Emulator Visual QA (`adb`, `logcat`)
+- **AI Engineering:** Structured Coding Agent Rules (`GEMINI.md` / Skills), Automated QA Gates, Local Whisper AI
 - **Privacy & Security:** Zero-Network Offline Architecture (`0 INTERNET`), SAF & Android Photo Picker (zero broad storage permissions), Atomic Disk I/O, Zip Slip Protection
 
 ### Contact
