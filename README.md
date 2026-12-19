@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Ahmed Ayman
 
-<!--
-**ahmed-ayman-dev/ahmed-ayman-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Android & Desktop Developer** — `Flutter` · `Kotlin (Jetpack Compose)` · `Python`
 
-Here are some ideas to get you started:
+I build **privacy-first, offline-first** mobile and desktop applications engineered for modern **Android 16 (API 36)** standards, 16 KB page-size compliance, clean architecture, and real-world reliability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **Itqan (إتقان)** | Flutter · Native Kotlin · SQLite | Offline-first (`0 INTERNET`) spaced-repetition & study notes app. Features a custom native Android `PdfRenderer` engine (`0 KB` third-party `.so` bloat, Android 15+ password PDF support), 2-mode PDF-to-Questions splitter, offline AI report generator, and cross-device `.ZIP` backup/restore. |
+| **Thabat (ثبات)** | Kotlin · Jetpack Compose | Ultra-lightweight (`2.55 MB`) offline focus & study guard (`0 INTERNET`), Android 16 16 KB aligned, V1/V2/V3 signed release, verified with automated tests. |
+| **ClipSnap (مقتطف)** | Android · Java 17 · FFmpeg · aria2c | High-speed multi-engine media downloader and audio extractor with Cronet HTTP/3 support. |
+| **Laqta Studio (لقطة)** | Windows Desktop · FFmpeg | Desktop screen recorder & video editor with audio isolation, interactive overlays, and privacy blur *(In Active Development)*. |
+
+### Core Technical Stack
+
+- **Mobile:** Flutter (Dart), Native Android (Kotlin, Jetpack Compose, `MethodChannel`), SQLite, Android 14–16 (API 34–36), 16 KB ELF Alignment, R8 / `--obfuscate`
+- **Desktop & Systems:** Python (`asyncio`, WebSockets), FFmpeg, Automated Android Emulator Visual QA (`adb`, `logcat`)
+- **Privacy & Security:** Zero-Network Offline Architecture (`0 INTERNET`), SAF & Android Photo Picker (zero broad storage permissions), Atomic Disk I/O, Zip Slip Protection
+
+### Contact
+
+- **Email:** [ahmed.ayman.a7med@gmail.com](mailto:ahmed.ayman.a7med@gmail.com)
+- **Location:** Egypt (Available for remote freelance & contract projects)
