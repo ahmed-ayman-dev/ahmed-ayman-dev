@@ -8,7 +8,7 @@ I build **privacy-first, offline-first** mobile and desktop applications enginee
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **Itqan (إتقان)** | Flutter · Native Kotlin · SQLite | Offline-first (`0 INTERNET`) spaced-repetition & study notes app. Features a custom native Android `PdfRenderer` engine (`0 KB` third-party `.so` bloat, Android 15+ password PDF support), 2-mode PDF-to-Questions splitter, offline AI report generator, and cross-device `.ZIP` backup/restore. |
+|[**Itqan (إتقان)**](https://github.com/ahmed-ayman-dev/itqan) | Flutter · Native Kotlin · SQLite | Offline-first (`0 INTERNET`) spaced-repetition & study notes app. Features a custom native Android `PdfRenderer` engine (`0 KB` third-party `.so` bloat, Android 15+ password PDF support), 2-mode PDF-to-Questions splitter, offline AI report generator, and cross-device `.ZIP` backup/restore. |
 | **Thabat (ثبات)** | Kotlin · Jetpack Compose | Ultra-lightweight (`2.55 MB`) offline focus & study guard (`0 INTERNET`), Android 16 16 KB aligned, V1/V2/V3 signed release, verified with automated tests. |
 | **ClipSnap (مقتطف)** | Android · Java 17 · FFmpeg · aria2c | High-speed multi-engine media downloader and audio extractor with Cronet HTTP/3 support. |
 | **Laqta Studio (لقطة)** | Windows Desktop · FFmpeg | Desktop screen recorder & video editor with audio isolation, interactive overlays, and privacy blur *(In Active Development)*. |
